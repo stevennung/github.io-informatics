@@ -1,1 +1,48 @@
-https://editor.p5js.org/stevennung/sketches/st2KDVFgh
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+nav {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #cccccc;
+}
+
+nav a {
+  margin-right: 12px;
+  text-decoration: none;
+  color: #990000;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h1, h2, h3 {
+  color: #990000;
+}
+
+iframe {
+  max-width: 100%;
+  border: 1px solid #cccccc;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+}
+
+hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #cccccc;
+}
